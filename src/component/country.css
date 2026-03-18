@@ -1,0 +1,27 @@
+.country-card{
+    box-shadow: 0 0 10px rgba(171, 121, 250, 0.692);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.visited-country-card{
+    box-shadow: 0 0 10px rgba(40, 255, 76, 0.76);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+button{
+    padding: 10px 20px;
+    background: #010729;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+.tag{
+    background: #000;
+    padding: 8px 20px;
+    margin-left: 15px;
+    border-radius: 12px;
+}

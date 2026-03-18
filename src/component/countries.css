@@ -1,0 +1,15 @@
+.countries{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+ol{
+    color: white;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+ol li{
+    margin-bottom: 10px;
+}
